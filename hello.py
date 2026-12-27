@@ -1,3 +1,8 @@
-print("hello,python!")
-print("我开始学python了。")
-print("我要成为算法工程师！")
+def main():
+    name = input("what is your name?")
+    hello(name)
+
+def hello(to="world"):
+    print("hello", to)
+
+main()
